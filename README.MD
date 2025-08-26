@@ -34,34 +34,7 @@ Proyek ini dibangun di atas tumpukan teknologi modern untuk memastikan performa,
 
 ---
 
-## 📁 Struktur Proyek
 
-Proyek ini menggunakan pendekatan **monorepo** dengan struktur folder yang bersih dan terorganisir.
-
-.
-├── backend/ # Kode server Express.js dan API
-│ ├── src/
-│ │ └── index.ts # Endpoint API utama
-│ ├── .env # Variabel lingkungan backend
-│ └── package.json
-│
-├── frontend/ # Kode aplikasi Next.js
-│ ├── src/
-│ │ ├── app/ # Next.js App Router
-│ │ │ ├── (auth)/ # Grup rute untuk login & registrasi
-│ │ │ └── (dashboard)/ # Grup rute untuk dashboard terproteksi
-│ │ │ ├── (admin)/
-│ │ │ └── layout.tsx
-│ │ ├── components/ # Komponen UI yang dapat digunakan kembali
-│ │ │ ├── layouts/
-│ │ │ └── ui/
-│ │ └── lib/ # Fungsi utilitas (misalnya, Supabase client)
-│ ├── .env.local # Variabel lingkungan frontend
-│ └── package.json
-│
-└── README.md
-
----
 
 ## ⚙️ Persiapan dan Instalasi
 
